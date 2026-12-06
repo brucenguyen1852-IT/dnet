@@ -61,10 +61,11 @@ document.addEventListener('DOMContentLoaded', function () {
   // Menu sticky + nut len dau trang
   const menu = document.getElementById('mainMenu');
   const backToTop = document.getElementById('backToTop');
+  const menuTop = menu.offsetTop;
 
   window.addEventListener('scroll', function () {
     const y = window.scrollY;
-    menu.classList.toggle('scrolled', y > 360);
+    menu.classList.toggle('scrolled', y > menuTop);
     backToTop.classList.toggle('show', y > 500);
   });
 
